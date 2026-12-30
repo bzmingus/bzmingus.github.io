@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bryan&#x27;s Block Yard — Brayne Games</title>
+<meta name="description" content="Bryan&#x27;s Block Yard: a calm block puzzle on a 10 by 10 board. Fill rows and columns to clear them. On the App Store.">
+<style>
+  :root {
+    --bg: #23252b;
+    --panel: #2b2e35;
+    --ink: #e8e4da;
+    --muted: #a8a396;
+    --gold: #c9a35c;
+    --line: #3a3d45;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  .back {
+    display: inline-block;
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+  .back:hover { text-decoration: underline; }
+  .apphead {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 24px;
+    margin-bottom: 32px;
+  }
+  .apphead img {
+    width: 110px;
+    height: 110px;
+    border-radius: 24px;
+    border: 1px solid var(--line);
+    flex-shrink: 0;
+  }
+  h1 { margin: 0 0 6px; font-size: 32px; line-height: 1.2; }
+  .badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    color: var(--muted);
+  }
+  .storebtn {
+    display: inline-block;
+    background: var(--gold);
+    color: #23252b;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    margin: 8px 8px 4px 0;
+  }
+  .storebtn:hover { filter: brightness(1.08); }
+  h2 { font-size: 21px; margin: 36px 0 10px; color: var(--gold); }
+  ul { margin: 10px 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  .game {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 0 0 16px;
+  }
+  .game strong { color: var(--gold); }
+  .game p { margin: 6px 0 0; color: var(--ink); }
+  .shotrow {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    padding: 4px 0 12px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .shotrow img {
+    height: 420px;
+    width: auto;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    flex-shrink: 0;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 15px;
+  }
+  footer a { color: var(--gold); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">&larr; All games</a>
+<div class="apphead">
+  <img src="../assets/blockyard-icon.png" alt="Bryan&#x27;s Block Yard app icon">
+  <div>
+    <h1>Bryan&#x27;s Block Yard</h1>
+    <span class="badge">Available on the App Store</span>
+  </div>
+</div>
+<p>Bryan&#x27;s Block Yard is a calm, clever block puzzle. Drag one piece at a time onto a 10 by 10 board, fill a whole row or column to clear it, and keep the board open for as long as you can.</p>
+<a class="storebtn" href="https://apps.apple.com/us/app/id6847955305">Download on the App Store</a>
+<h2>How it plays</h2>
+<ul>
+  <li>Drag a piece from the tray onto the board. An outline shows exactly where it will land.</li>
+  <li>Fill a complete row or column and it clears.</li>
+  <li>Place all three pieces and three new ones arrive.</li>
+  <li>The game ends when none of your pieces fit anywhere.</li>
+</ul>
+<h2>Two ways to play</h2>
+<div class="game"><strong>Classic</strong><p>Pieces don&#x27;t turn and nothing is pointed out for you. It&#x27;s just you and the board. Classic scores go on the leaderboard.</p></div>
+<div class="game"><strong>Casual</strong><p>Tap a piece to turn it. The rows and columns you&#x27;re about to fill light up, and the board warns you when a move would leave another piece with nowhere to go.</p></div>
+<h2>Scoring</h2>
+<ul>
+  <li>One point for every square you place</li>
+  <li>Clear several lines at once for a much bigger bonus</li>
+  <li>Keep clearing turn after turn and your combo multiplies the bonus</li>
+  <li>Each mode keeps its own best score</li>
+</ul>
+<h2>Easy to live with</h2>
+<ul>
+  <li>No timer. Take as long as you like.</li>
+  <li>Your game is saved when you leave and waits for you when you come back</li>
+  <li>A Game Center leaderboard for Classic high scores</li>
+</ul>
+<p>Free to play. Remove Ads is a one-time purchase. Made for iPhone and iPad.</p>
+<h2>Screenshots</h2>
+<div class="shotrow">
+  <img src="../assets/shots/blockyard/01.jpg" alt="A Casual game in progress">
+  <img src="../assets/shots/blockyard/02.jpg" alt="Rows and columns about to clear">
+  <img src="../assets/shots/blockyard/03.jpg" alt="The board">
+  <img src="../assets/shots/blockyard/04.jpg" alt="How to play">
+</div>
+<footer>
+  &copy; 2026 Brayne Games &middot; <a href="../privacy.html">Privacy Policy</a> &middot; <a href="mailto:admin@BrayneGames.com">admin@BrayneGames.com</a>
+</footer>
+
+</div>
+<script data-goatcounter="https://braynegames.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
